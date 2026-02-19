@@ -1,8 +1,5 @@
 # sbg-can-interface-teensy4.0
 CAN communication interface between teensy and SBG inertial sensor using  SN65HVD230 transeiver
-
-# SBG CAN Interface – Teensy 4.0
-
 ## Overview
 This project implements CAN communication between a Teensy 4.0 microcontroller and an SBG inertial navigation sensor using the SN65HVD230 CAN transceiver.
 
